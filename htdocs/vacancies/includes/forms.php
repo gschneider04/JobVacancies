@@ -13,6 +13,11 @@
                 <label>Title</label>
                 <input type="text" class="form-control" name="title">
             </div>
+                
+            <div class="form-group">
+                    <label>Department</label>
+                    <input type="text" class="form-control" name="department">
+                </div>
 
             <div class="form-group">
                 <label>Description</label>

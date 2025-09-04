@@ -2,6 +2,8 @@
 
 namespace App\Entity;
 
+use App\Db\Database;
+
 class Vacancy{
 
     /**
@@ -15,6 +17,12 @@ class Vacancy{
      * @var string
      */
     public $TITLE;
+
+    /**
+     * Departamento para onde vai ser feito a entrevista da vaga 
+     * @var string
+     */
+    public $DEPARTMENT;
 
     /**
      * Descrição da vaga
@@ -33,5 +41,24 @@ class Vacancy{
      * @var string
      */
     public $DATE;
+
+    /**
+     * Método responsável por fazer o cadastro de uma nova vaga com base nos parametros acima
+     * @return boolean
+     */
+    public function register(){
+        //DEFINIR A DATA
+        $this->DATE = date('Y-m-d H:i:s');
+
+        //INSERIR A VAGA NO BANCO
+        $obDatabase = new Database('Vacancies');
+        echo "<pre>"; print_r($obDatabase); echo "</pre>"; exit;
+
+
+        //ATRIBUIR O ID DA VAGA NA INSTANCIA
+
+
+        //RETORNAR SUCESSO
+    }
 
 }

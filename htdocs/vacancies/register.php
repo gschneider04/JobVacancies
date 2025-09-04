@@ -7,15 +7,16 @@ require __DIR__.'/vendor/autoload.php';
 use \App\Entity\Vacancy;
 
 // VALIDATION POST INFORMATIONS:
-
-if(isset($_POST['title'],$_POST['description'],$_POST['status'])){
+if(isset($_POST['title'], $_POST['department'],$_POST['description'],$_POST['status'])){
     // die('register');
 
     
     $obVacancy = new Vacancy;
     $obVacancy->TITLE = $_POST['title'];
+    $obVacancy->DEPARTMENT = $_POST['department'];
     $obVacancy->DESCRIPTION = $_POST['description'];
     $obVacancy->STATUS = $_POST['status'];
+    $obVacancy->register();
 
     echo "<pre>"; print_r($obVacancy); echo "</pre>"; exit;
 

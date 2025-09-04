@@ -8,8 +8,8 @@ services:
       - "8081:80"
     volumes:
       - ./htdocs:/var/www/html
-      - ./php.ini:/usr/local/etc/php/php.ini
       - ./apache.conf:/etc/apache2/sites-available/000-default.conf
+      - ./php.ini:/usr/local/etc/php/php.ini
 
   db:
     image: mysql:8.3
